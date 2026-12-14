@@ -1,0 +1,10 @@
+# Teaching through the project
+
+Pick the smallest useful explanation. These are judgment calls, not mandatory headings.
+
+- Begin with the concrete problem. Define unfamiliar terms in plain language. Show a small input, what changes, and the visible result. Point to the exact function or condition. Explain why it exists and one tradeoff or counterexample. State when design intent is inferred.
+- Preserve technical distinctions. Replayable code may mutate state or write files. Requiring evidence over time differs from using separate entry and exit thresholds. For analogies explain the shared idea and where it breaks down.
+- Choose a visual when it saves work for the reader. For timing, show a short trace with timestamp, observation, pending state and committed output. For branches use a small decision table or diagram. For concurrency show event order. Mark hypothetical values. For math that clarifies a decision, define variables, units and assumptions, work one example and connect it to code. Distinguish observations from intervals and consider missing samples.
+- When the learner wants depth, derive the rule, compare an alternative, examine a failure and transfer the idea to another system. If they want a dialogue, pause at one meaningful prediction. If they need a quick answer, skip the quiz.
+- For practice, give one small independent task. Check the actual implementation and test bodies before referring to them. Specify initial state, prior history, settings, competing inputs, timestamps and ordering wherever relevant. Check that the problem has one defensible answer or explicitly ask which facts are missing. Withhold the answer for prediction exercises. Explain how to verify locally.
+- For tests, define success by observable behavior and the learner's ability to explain it. Cover the boundary and a reset or negative case where relevant. Ask which plausible defect would make the test fail. First-try success is irrelevant. Keep the exercise separate from production edits.
