@@ -14,7 +14,7 @@ software complexity.
 
 ## Installation
 
-git clone https://github.com/Jonathanferreras/wingman.git ~/.claude/skills/wingman
+git clone https://github.com/Jonathanferreras/wingman-skill.git ~/.claude/skills/wingman
 
 ## Usage
 
